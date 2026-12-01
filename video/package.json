@@ -15,7 +15,7 @@
     "@fontsource/jetbrains-mono": "5.3.0",
     "@remotion/cli": "4.0.546",
     "@remotion/fonts": "4.0.546",
-    "@remotion/media": "4.0.546",
+    "@remotion/media": "4.0.547",
     "@remotion/transitions": "4.0.546",
     "react": "19.3.1",
     "react-dom": "19.3.1",
